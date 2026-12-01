@@ -1,0 +1,46 @@
+// Total forbidden traces read: 20
+// Total ATCs produced: 4
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0 -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg__sim::BatteryMonitor::o_batteryLow -> state fail {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1 -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg__sim::BatteryMonitor::o_batteryLow -> state fail {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0 -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg__sim::BatteryMonitor::o_batteryLow -> state fail {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1 -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg__sim::BatteryMonitor::o_batteryLow -> state fail {
+                }
+            }
+        }
+    }
+}

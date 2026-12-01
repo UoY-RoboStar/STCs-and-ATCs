@@ -1,0 +1,11 @@
+// Tests for RoboSim component 'WaterMonitor' with length up to 4: 6 traces generated in 38.439s CPU time
+// Format: t0, ..., tn, fevent
+// <t0,...,tn> is a valid trace followed by a 'fevent' that is forbidden
+cspm robosim WaterMonitor_timed_traces associated to pre_pkg__sim::WaterMonitor {
+t0: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.false, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.false, pre_pkg__sim::WaterMonitor::registerWrite.pre_pkg__sim::WaterMonitor::o_monitorEmpty
+t1: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.false, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.true, tock
+t2: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.false, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.true, pre_pkg__sim::WaterMonitor::registerWrite.pre_pkg__sim::WaterMonitor::o_monitorEmpty
+t3: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.true, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.false, pre_pkg__sim::WaterMonitor::registerWrite.pre_pkg__sim::WaterMonitor::o_monitorEmpty
+t4: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.true, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.true, tock
+t5: pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOff.true, pre_pkg__sim::WaterMonitor::registerRead.pre_pkg__sim::WaterMonitor::i_monitorOn.true, pre_pkg__sim::WaterMonitor::registerWrite.pre_pkg__sim::WaterMonitor::o_monitorEmpty
+}

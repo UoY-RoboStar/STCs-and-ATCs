@@ -1,0 +1,110 @@
+// Total forbidden traces read: 98
+// Total ATCs produced: 2
+// CPU time taken: 0.001 s
+
+testsuite {
+    testcase {
+        state ok {
+            tock -> state fail {
+            }
+            !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+            }
+            !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+            }
+            !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                }
+                !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state ok {
+                    !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                    }
+                    tock -> state ok {
+                        !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                        }
+                        !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                        }
+                        !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                        }
+                        tock -> state ok {
+                            !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                            }
+                            !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                            }
+                            !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                            }
+                            tock -> state ok {
+                                !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                }
+                                !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                }
+                                !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                }
+                                tock -> state ok {
+                                    !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                    }
+                                    !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                    }
+                                    !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                    }
+                                    tock -> state ok {
+                                        !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                        }
+                                        !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                        }
+                                        !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                        }
+                                        tock -> state ok {
+                                            !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                            }
+                                            !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                            }
+                                            !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                            }
+                                            tock -> state ok {
+                                                !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                                }
+                                                !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                                }
+                                                !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                    !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state fail {
+                                                    }
+                                                    !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                                                    }
+                                                    !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state fail {
+                                                    }
+                                                    tock -> state ok {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state ok {
+            !pre_pkg_taxi_sim::ModTaxi::o_CheckIlluminationStatus -> state ok {
+                !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state fail {
+                }
+                !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state ok {
+                }
+                tock -> state ok {
+                }
+            }
+            !pre_pkg_taxi_sim::ModTaxi::o_CalcCoherenceHeading -> state ok {
+            }
+            !pre_pkg_taxi_sim::ModTaxi::o_CalcAvoidanceHeading -> state ok {
+            }
+            tock -> state ok {
+            }
+        }
+    }
+}

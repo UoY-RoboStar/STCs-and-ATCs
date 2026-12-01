@@ -1,0 +1,182 @@
+// Total forbidden traces read: 46
+// Total ATCs produced: 8
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.false -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.false -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.false -> state ok {
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                        tock -> state ok {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.false -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.false -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.true -> state ok {
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                        tock -> state ok {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.false -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.true -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.false -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.false -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.true -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.true -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.true -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.false -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.false -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.true -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.false -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.true -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.true -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.true -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.false -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Spray::i_monitorEmpty.true -> state null {
+                ?pre_pkg__sim::Spray::i_startSpray.true -> state null {
+                    ?pre_pkg__sim::Spray::i_stopSpray.true -> state ok {
+                        tock -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOff -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_monitorOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_pumpOn -> state fail {
+                        }
+                        !pre_pkg__sim::Spray::o_waterEmpty -> state fail {
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

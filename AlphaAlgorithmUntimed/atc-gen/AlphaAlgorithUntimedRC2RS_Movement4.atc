@@ -1,0 +1,1446 @@
+// Total forbidden traces read: 648
+// Total ATCs produced: 24
+// CPU time taken: 0.063 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.false.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.0 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.1 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.false."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_left" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_aggregation_sim::Movement::i_neighbours.true.2 -> state null {
+                ?pre_pkg_aggregation_sim::Movement::i_obstacle.true."main_Position_right" -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -2, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| -1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 0, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 1, 2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -2 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, -1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 0 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 1 |) -> state fail {
+                    }
+                    !pre_pkg_aggregation_sim::Movement::o_move.(| 2, 2 |) -> state fail {
+                    }
+                }
+            }
+        }
+    }
+}

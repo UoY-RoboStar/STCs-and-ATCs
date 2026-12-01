@@ -1,0 +1,902 @@
+// Total forbidden traces read: 320
+// Total ATCs produced: 32
+// CPU time taken: 0.002 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.true.0 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.true.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 1, 0 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg1096__sim_CommunicationC::CommunicationC::i_broadcast.false.1 -> state null {
+                ?pkg1096__sim_CommunicationC::CommunicationC::i_receive.false.(| 0, 1 |) -> state ok {
+                    tock -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_broadcast.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 0, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 0 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_receive.(| 1, 1 |) -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.0 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.1 -> state fail {
+                    }
+                    !pkg1096__sim_CommunicationC::CommunicationC::o_robots.2 -> state fail {
+                    }
+                }
+            }
+        }
+    }
+}

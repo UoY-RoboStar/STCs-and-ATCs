@@ -1,0 +1,9 @@
+// Tests for RoboSim component 'Humanoid' with length up to 5: 4 traces generated in 7.152s CPU time
+// Format: t0, ..., tn, fevent
+// <t0,...,tn> is a valid trace followed by a 'fevent' that is forbidden
+cspm robosim Humanoid_timed_traces associated to pre_pkg_head_sim::Humanoid {
+t0: pre_pkg_head_sim::Humanoid::registerRead.pre_pkg_head_sim::Humanoid::i_wallDetected.false, tock
+t1: pre_pkg_head_sim::Humanoid::registerRead.pre_pkg_head_sim::Humanoid::i_wallDetected.false, pre_pkg_head_sim::Humanoid::registerWrite.pre_pkg_head_sim::Humanoid::o_turn
+t2: pre_pkg_head_sim::Humanoid::registerRead.pre_pkg_head_sim::Humanoid::i_wallDetected.true, tock
+t3: pre_pkg_head_sim::Humanoid::registerRead.pre_pkg_head_sim::Humanoid::i_wallDetected.true, pre_pkg_head_sim::Humanoid::registerWrite.pre_pkg_head_sim::Humanoid::o_turn
+}

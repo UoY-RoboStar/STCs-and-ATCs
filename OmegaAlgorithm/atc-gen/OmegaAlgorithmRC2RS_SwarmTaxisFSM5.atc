@@ -1,0 +1,34 @@
+// Total forbidden traces read: 46
+// Total ATCs produced: 2
+// CPU time taken: 0.001 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_taxi_sim::SwarmTaxisFSM::i_anyRobotToAvoid.false -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CalcAvoidanceHeading -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CheckIlluminationStatus -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CalcCoherenceHeading -> state fail {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_taxi_sim::SwarmTaxisFSM::i_anyRobotToAvoid.true -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CalcAvoidanceHeading -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CheckIlluminationStatus -> state fail {
+                }
+                !pre_pkg_taxi_sim::SwarmTaxisFSM::o_CalcCoherenceHeading -> state fail {
+                }
+            }
+        }
+    }
+}

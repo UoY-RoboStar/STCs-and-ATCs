@@ -1,0 +1,70 @@
+// Total forbidden traces read: 48
+// Total ATCs produced: 4
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_siren_sim::SirenS::i_startSiren.false -> state null {
+                ?pre_pkg_siren_sim::SirenS::i_stopSiren.false -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_red5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_green5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_play -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_siren_sim::SirenS::i_startSiren.false -> state null {
+                ?pre_pkg_siren_sim::SirenS::i_stopSiren.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_red5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_green5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_play -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_siren_sim::SirenS::i_startSiren.true -> state null {
+                ?pre_pkg_siren_sim::SirenS::i_stopSiren.false -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_red5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_green5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_play -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_siren_sim::SirenS::i_startSiren.true -> state null {
+                ?pre_pkg_siren_sim::SirenS::i_stopSiren.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_red5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_green5s -> state fail {
+                    }
+                    !pre_pkg_siren_sim::SirenS::o_play -> state fail {
+                    }
+                }
+            }
+        }
+    }
+}

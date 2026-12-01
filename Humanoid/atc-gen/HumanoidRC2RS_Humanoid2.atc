@@ -1,0 +1,26 @@
+// Total forbidden traces read: 4
+// Total ATCs produced: 2
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_head_sim::Humanoid::i_wallDetected.true -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg_head_sim::Humanoid::o_turn -> state fail {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_head_sim::Humanoid::i_wallDetected.false -> state ok {
+                tock -> state fail {
+                }
+                !pre_pkg_head_sim::Humanoid::o_turn -> state fail {
+                }
+            }
+        }
+    }
+}

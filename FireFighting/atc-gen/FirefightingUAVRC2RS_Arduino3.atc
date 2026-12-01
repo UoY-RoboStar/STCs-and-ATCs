@@ -1,0 +1,2310 @@
+// Total forbidden traces read: 664
+// Total ATCs produced: 64
+// CPU time taken: 0.005 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.true.0 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.true.0 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.false -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                            tock -> state ok {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.false -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::Arduino::i_gimbalPitch.false.1 -> state null {
+                ?pre_pkg__sim::Arduino::i_gimbalYaw.false.1 -> state null {
+                    ?pre_pkg__sim::Arduino::i_startSpray.true -> state null {
+                        ?pre_pkg__sim::Arduino::i_stopSpray.true -> state ok {
+                            tock -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOff -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalPitchAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWritePan.1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_waterEmpty -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.-1 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.0 -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalYawAck -> state fail {
+                            }
+                            !pre_pkg__sim::Arduino::o_pumpOn -> state ok {
+                            }
+                            !pre_pkg__sim::Arduino::o_gimbalWriteTilt.1 -> state fail {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

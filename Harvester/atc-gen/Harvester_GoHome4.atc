@@ -1,0 +1,238 @@
+// Total forbidden traces read: 84
+// Total ATCs produced: 4
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_pick -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                }
+                tock -> state null {
+                    ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                        !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_pick -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                        }
+                        tock -> state null {
+                            ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                                !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_pick -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                tock -> state null {
+                    ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                        tock -> state null {
+                            ?pkg727_main_sim::GoHome::i_startGoHome.true -> state ok {
+                                tock -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_pick -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                                }
+                                !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                                }
+                            }
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.0 -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.1 -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_pick -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.0 -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.1 -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_goHome -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_hideArm -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_endGoHome -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.0 -> state ok {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.1 -> state ok {
+                        }
+                    }
+                }
+                !pkg727_main_sim::GoHome::o_drop.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_drop.1 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_pick -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.1 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_goHome -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_hideArm -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_endGoHome -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_move.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_move.1 -> state ok {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg727_main_sim::GoHome::i_startGoHome.false -> state ok {
+                tock -> state null {
+                    ?pkg727_main_sim::GoHome::i_startGoHome.true -> state ok {
+                        tock -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_pick -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                        }
+                        !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                        }
+                    }
+                }
+                !pkg727_main_sim::GoHome::o_drop.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_drop.1 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_pick -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.1 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_goHome -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_hideArm -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_endGoHome -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_move.0 -> state ok {
+                }
+                !pkg727_main_sim::GoHome::o_move.1 -> state ok {
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pkg727_main_sim::GoHome::i_startGoHome.true -> state ok {
+                tock -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_drop.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_drop.1 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_pick -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_grasp.1 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_goHome -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_hideArm -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_endGoHome -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_move.0 -> state fail {
+                }
+                !pkg727_main_sim::GoHome::o_move.1 -> state fail {
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,838 @@
+// Total forbidden traces read: 180
+// Total ATCs produced: 16
+// CPU time taken: 0.002 s
+
+testsuite {
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                    }
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                    }
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                    }
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                    }
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.false -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.false -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                    tock -> state null {
+                        ?RandomWalk::i_DisableClusterWatch.true -> state null {
+                            ?RandomWalk::i_EnableClusterWatch.true -> state ok {
+                                !RandomWalk::o_RWMove.(| -1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| -1, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                                }
+                                !RandomWalk::o_RWMove.(| 0, 1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, -1 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 0 |) -> state fail {
+                                }
+                                !RandomWalk::o_RWMove.(| 1, 1 |) -> state fail {
+                                }
+                                tock -> state fail {
+                                }
+                            }
+                        }
+                    }
+                    !RandomWalk::o_RWMove.(| -1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| -1, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 0, 1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, -1 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 0 |) -> state ok {
+                    }
+                    !RandomWalk::o_RWMove.(| 1, 1 |) -> state ok {
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,54 @@
+// Total forbidden traces read: 6
+// Total ATCs produced: 4
+// CPU time taken: 0.000 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg__sim::WaterMonitor::i_monitorOff.false -> state null {
+                ?pre_pkg__sim::WaterMonitor::i_monitorOn.false -> state ok {
+                    !pre_pkg__sim::WaterMonitor::o_monitorEmpty -> state fail {
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::WaterMonitor::i_monitorOff.false -> state null {
+                ?pre_pkg__sim::WaterMonitor::i_monitorOn.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg__sim::WaterMonitor::o_monitorEmpty -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::WaterMonitor::i_monitorOff.true -> state null {
+                ?pre_pkg__sim::WaterMonitor::i_monitorOn.false -> state ok {
+                    !pre_pkg__sim::WaterMonitor::o_monitorEmpty -> state fail {
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg__sim::WaterMonitor::i_monitorOff.true -> state null {
+                ?pre_pkg__sim::WaterMonitor::i_monitorOn.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg__sim::WaterMonitor::o_monitorEmpty -> state fail {
+                    }
+                }
+            }
+        }
+    }
+}

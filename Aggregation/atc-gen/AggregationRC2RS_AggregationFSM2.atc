@@ -1,0 +1,54 @@
+// Total forbidden traces read: 80
+// Total ATCs produced: 4
+// CPU time taken: 0.001 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::AggregationFSM::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::AggregationFSM::i_seeWall.false -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_main_sim::AggregationFSM::o_moveRobot -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::AggregationFSM::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::AggregationFSM::i_seeWall.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_main_sim::AggregationFSM::o_moveRobot -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::AggregationFSM::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::AggregationFSM::i_seeWall.false -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_main_sim::AggregationFSM::o_moveRobot -> state fail {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::AggregationFSM::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::AggregationFSM::i_seeWall.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_main_sim::AggregationFSM::o_moveRobot -> state fail {
+                    }
+                }
+            }
+        }
+    }
+}

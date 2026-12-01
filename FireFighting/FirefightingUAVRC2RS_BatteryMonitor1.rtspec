@@ -1,0 +1,25 @@
+// Tests for RoboSim component 'BatteryMonitor' with length up to 4: 20 traces generated in 1m 38s CPU time
+// Format: t0, ..., tn, fevent
+// <t0,...,tn> is a valid trace followed by a 'fevent' that is forbidden
+cspm robosim BatteryMonitor_timed_traces associated to pre_pkg__sim::BatteryMonitor {
+t0: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock
+t1: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t2: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t3: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t4: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, tock
+t5: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t6: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, tock
+t7: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t8: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock
+t9: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t10: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t11: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t12: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, tock
+t13: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t14: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, tock
+t15: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.false.1, tock, pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t16: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, tock
+t17: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.0, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+t18: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, tock
+t19: pre_pkg__sim::BatteryMonitor::registerRead.pre_pkg__sim::BatteryMonitor::i_batteryInfo.true.1, pre_pkg__sim::BatteryMonitor::registerWrite.pre_pkg__sim::BatteryMonitor::o_batteryLow
+}

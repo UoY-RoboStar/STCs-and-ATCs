@@ -1,0 +1,1870 @@
+// Total forbidden traces read: 84
+// Total ATCs produced: 64
+// CPU time taken: 0.005 s
+
+testsuite {
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                    }
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state fail {
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                    }
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state fail {
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                    }
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state fail {
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                }
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                            }
+                                            tock -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                tock -> state null {
+                                    ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                            tock -> state fail {
+                                            }
+                                            !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                            }
+                                        }
+                                    }
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                tock -> state fail {
+                                }
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                    tock -> state null {
+                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                tock -> state ok {
+                                }
+                            }
+                        }
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    tock -> state fail {
+                    }
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                    }
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                    }
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                    }
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                }
+                                                tock -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                    tock -> state null {
+                                        ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                tock -> state fail {
+                                                }
+                                                !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                }
+                                            }
+                                        }
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    tock -> state fail {
+                                    }
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                        tock -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                    }
+                                                    tock -> state ok {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                        tock -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeRobot.false -> state null {
+                                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                    }
+                                                    tock -> state ok {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    tock -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                        tock -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                                ?pre_pkg_main_sim::M::i_seeWall.false -> state ok {
+                                                    !pre_pkg_main_sim::M::o_moveRobot -> state fail {
+                                                    }
+                                                    tock -> state ok {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    tock -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+    testcase {
+        state null {
+            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                        tock -> state null {
+                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                        tock -> state null {
+                                            ?pre_pkg_main_sim::M::i_seeRobot.true -> state null {
+                                                ?pre_pkg_main_sim::M::i_seeWall.true -> state ok {
+                                                    tock -> state fail {
+                                                    }
+                                                    !pre_pkg_main_sim::M::o_moveRobot -> state ok {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    tock -> state ok {
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    tock -> state ok {
+                    }
+                }
+            }
+        }
+    }
+}
